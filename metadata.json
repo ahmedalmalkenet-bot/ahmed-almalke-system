@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة البصمة والحضور المؤسسي | TCMS Enterprise",
+  "description": "نظام متكامل لإدارة البصمة وتسجيل الحضور والانصراف والرواتب والمناوبات، مع دعم تعدد قواعد البيانات (SQLite / MySQL)، والمزامنة التلقائية بين الخوادم، وواجهة برمجة تطبيقات للتكامل المؤسسي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

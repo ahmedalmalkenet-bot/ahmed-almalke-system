@@ -1,0 +1,16 @@
+{
+  "nodeId": "node-357e8eb1",
+  "activeDbId": "main",
+  "autoSyncIntervalSec": 60,
+  "profiles": [
+    {
+      "id": "main",
+      "name": "القاعدة الرئيسية (SQLite محلي)",
+      "engine": "sqlite",
+      "locationType": "local",
+      "sqliteFile": "main.sqlite",
+      "createdAt": "2026-12-05T02:45:18.580Z",
+      "notes": "قاعدة البيانات الافتراضية على هذا الخادم"
+    }
+  ]
+}
